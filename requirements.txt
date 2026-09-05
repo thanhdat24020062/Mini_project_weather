@@ -1,0 +1,6 @@
+numpy==2.4.6
+pandas==3.0.3
+python-dateutil==2.9.0.post0
+six==1.17.0
+psycopg[binary]==3.2.9
+pytest==8.4.1

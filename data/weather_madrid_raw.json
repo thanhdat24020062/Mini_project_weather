@@ -1,0 +1,46 @@
+{
+    "coord": {
+        "lon": -3.7026,
+        "lat": 40.4165
+    },
+    "weather": [
+        {
+            "id": 801,
+            "main": "Clouds",
+            "description": "mây thưa",
+            "icon": "02d"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 31.99,
+        "feels_like": 30.02,
+        "temp_min": 31.23,
+        "temp_max": 33.14,
+        "pressure": 1013,
+        "humidity": 21,
+        "sea_level": 1013,
+        "grnd_level": 941
+    },
+    "visibility": 10000,
+    "wind": {
+        "speed": 2.24,
+        "deg": 241,
+        "gust": 6.26
+    },
+    "clouds": {
+        "all": 22
+    },
+    "dt": 1784465003,
+    "sys": {
+        "type": 2,
+        "id": 2084029,
+        "country": "ES",
+        "sunrise": 1784437213,
+        "sunset": 1784490095
+    },
+    "timezone": 7200,
+    "id": 3117735,
+    "name": "Madrid",
+    "cod": 200
+}

@@ -1,3 +1,5 @@
+import json
+
 import pytest
 import pandas as pd
 from src.transformer import WeatherTransformer
@@ -45,3 +47,17 @@ def test_transform_empty_data_handling():
     df = transformer.transform({})
     
     assert df.empty == True
+
+
+def test_load_raw_data_unwraps_pipeline_envelope(tmp_path, sample_weather_data):
+    raw_file = tmp_path / "weather.json"
+    raw_file.write_text(
+        '{"ingested_at": "2026-09-06T10:00:00+00:00", "payload": '
+        + json.dumps(sample_weather_data, ensure_ascii=False)
+        + "}",
+        encoding="utf-8",
+    )
+
+    transformer = WeatherTransformer(str(raw_file))
+
+    assert transformer.load_raw_data()["name"] == "Hanoi"
